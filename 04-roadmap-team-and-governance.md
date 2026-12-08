@@ -44,3 +44,5 @@
 - **Documentation:** [https://astrorace.gitbook.io/astrorace-docs/](https://astrorace.gitbook.io/astrorace-docs/) · [https://astrorace.app/docs/](https://astrorace.app/docs/)
 - **X (Twitter):** [https://x.com/astroracegame](https://x.com/astroracegame)
 - **GitHub Organization:** [https://github.com/Astrorace](https://github.com/Astrorace)
+- **Discord:** [https://discord.gg/D3JKc2rEmh](https://discord.gg/D3JKc2rEmh)
+- **Telegram:** [https://t.me/astrorace_chat](https://t.me/astrorace_chat)

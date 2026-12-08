@@ -6,6 +6,7 @@
 * **Playable Web Client:** [https://play.astrorace.app](https://play.astrorace.app)
 * **Official X (Twitter):** [https://x.com/astroracegame](https://x.com/astroracegame)
 * **Official GitHub:** [https://github.com/Astrorace](https://github.com/Astrorace)
+* **Discord:** [https://discord.gg/D3JKc2rEmh](https://discord.gg/D3JKc2rEmh) · **Telegram:** [https://t.me/astrorace_chat](https://t.me/astrorace_chat)
 * **Headquarters:** Hong Kong
 
 ---
