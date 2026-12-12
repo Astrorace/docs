@@ -5,7 +5,8 @@
 Traditional PC and console combat racers lock players behind 40–70 GB downloads, while legacy Unity WebGL ports suffer from 100+ MB WASM cold starts and mobile browser memory crashes.
 
 ASTRORACE runs on a native **TypeScript + Babylon.js 9.28 + React 19** architecture featuring:
-- **Sub-3.5-Second Cold Start:** Instant click-to-hangar admission from X, Twitch, or YouTube links with one-click guest onboarding and zero mandatory wallet popups at entry.
+- **Desktop & Mobile Browser Play:** Full racing, combat, hangar tuning, and tournament participation directly in both desktop and mobile web browsers—using keyboard controls on desktop and responsive landscape touch controls on iOS and Android browsers, with zero app-store installs.
+- **Sub-3.5-Second Cold Start:** Instant click-to-hangar admission from X, Telegram, Discord, Twitch, or YouTube links with one-click guest onboarding and zero mandatory wallet popups at entry.
 - **Zero-Allocation Render Loop:** Cached PBR shader materials, adaptive device quality scaling across desktop and mobile viewports, and a procedural WebAudio Doppler engine.
 
 ---
